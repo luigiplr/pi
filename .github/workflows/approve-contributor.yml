@@ -1,6 +1,6 @@
 name: Approve Contributor
 
-on:
+on: # zizmor: ignore[dangerous-triggers] the script verifies the commenter has write access before changing files.
   issue_comment:
     types: [created]
 

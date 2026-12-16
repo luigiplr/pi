@@ -1,6 +1,6 @@
 name: Publish Model Catalog
 
-on:
+on: # zizmor: ignore[dangerous-triggers] only successful main CI can generate artifacts; publication is approval-gated.
   workflow_run:
     workflows:
       - CI

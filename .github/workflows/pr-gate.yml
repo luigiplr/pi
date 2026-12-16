@@ -1,6 +1,6 @@
 name: PR Gate
 
-on:
+on: # zizmor: ignore[dangerous-triggers] read-only gate uses default-branch API data and never checks out PR code.
   pull_request_target:
     types: [opened]
 
